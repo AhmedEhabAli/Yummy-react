@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@utility container {
+  margin-inline: auto;
+}
+
+.active {
+  @apply bg-black text-white;
+}
